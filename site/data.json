@@ -871,13 +871,14 @@
     "GULFSTREAM G280": 6,
     "GV-SP (G550)": 4,
     "GVI": 1,
+    "GVI (G650)": 1,
     "GVII-G400": 5,
     "GVII-G500": 55,
     "GVII-G600": 48,
     "GVIII-G700": 50,
-    "GVIII-G800": 72
+    "GVIII-G800": 71
   },
-  "pipeline_snapshot": "2026-11-30",
+  "pipeline_snapshot": "2026-12-02",
   "estimates": {
     "origin": "2026Q2",
     "target": "2026Q3",
@@ -1102,10 +1103,10 @@
         "quarter": "2026Q4",
         "window_start": "2026-10-04",
         "window_end": "2026-12-31",
-        "snapshot": "2026-11-30",
+        "snapshot": "2026-12-02",
         "definition": "E1",
         "events": {
-          "large": 23,
+          "large": 24,
           "mid": 3
         },
         "trailing": {
@@ -1119,15 +1120,15 @@
           }
         },
         "nowcast": {
-          "large": 17.189473684210526,
+          "large": 17.936842105263157,
           "mid": 2.2,
-          "total": 19.389473684210525
+          "total": 20.136842105263156
         },
         "band": [
-          8.669646098003629,
-          26.19101214574899
+          9.41701451905626,
+          26.93838056680162
         ],
-        "made_utc": "2026-11-30T08:28:57Z"
+        "made_utc": "2026-12-02T10:56:40Z"
       },
       "locked": null,
       "lock": null,
@@ -1601,6 +1602,16 @@
         "nowcast_large": 17.189473684210526,
         "nowcast_mid": 2.2,
         "nowcast_total": 19.389473684210525
+      },
+      {
+        "date": "2026-12-02",
+        "events_large": 24,
+        "events_mid": 3,
+        "trailing_registry_large": 190,
+        "trailing_registry_mid": 30,
+        "nowcast_large": 17.936842105263157,
+        "nowcast_mid": 2.2,
+        "nowcast_total": 20.136842105263156
       }
     ]
   }
