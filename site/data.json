@@ -868,17 +868,17 @@
     "G-IV": 2,
     "G-V": 2,
     "GIV-X (G450)": 6,
-    "GULFSTREAM G280": 6,
+    "GULFSTREAM G280": 5,
     "GV-SP (G550)": 4,
     "GVI": 1,
     "GVI (G650)": 1,
     "GVII-G400": 5,
-    "GVII-G500": 55,
+    "GVII-G500": 54,
     "GVII-G600": 48,
-    "GVIII-G700": 50,
-    "GVIII-G800": 71
+    "GVIII-G700": 49,
+    "GVIII-G800": 70
   },
-  "pipeline_snapshot": "2026-12-08",
+  "pipeline_snapshot": "2026-12-09",
   "estimates": {
     "origin": "2026Q2",
     "target": "2026Q3",
@@ -1103,11 +1103,11 @@
         "quarter": "2026Q4",
         "window_start": "2026-10-04",
         "window_end": "2026-12-31",
-        "snapshot": "2026-12-08",
+        "snapshot": "2026-12-09",
         "definition": "E1",
         "events": {
-          "large": 25,
-          "mid": 3
+          "large": 28,
+          "mid": 4
         },
         "trailing": {
           "reported": {
@@ -1120,15 +1120,15 @@
           }
         },
         "nowcast": {
-          "large": 18.78306878306878,
-          "mid": 2.2,
-          "total": 20.98306878306878
+          "large": 21.037037037037038,
+          "mid": 2.933333333333333,
+          "total": 23.97037037037037
         },
         "band": [
-          10.263241196861884,
-          27.784607244607244
+          13.250542784163475,
+          30.771908831908835
         ],
-        "made_utc": "2026-12-08T23:35:30Z"
+        "made_utc": "2026-12-09T11:29:20Z"
       },
       "locked": null,
       "lock": null,
@@ -1672,6 +1672,16 @@
         "nowcast_large": 18.78306878306878,
         "nowcast_mid": 2.2,
         "nowcast_total": 20.98306878306878
+      },
+      {
+        "date": "2026-12-09",
+        "events_large": 28,
+        "events_mid": 4,
+        "trailing_registry_large": 189,
+        "trailing_registry_mid": 30,
+        "nowcast_large": 21.037037037037038,
+        "nowcast_mid": 2.933333333333333,
+        "nowcast_total": 23.97037037037037
       }
     ]
   }
