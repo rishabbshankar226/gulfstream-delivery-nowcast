@@ -875,10 +875,10 @@
     "GVII-G400": 5,
     "GVII-G500": 53,
     "GVII-G600": 46,
-    "GVIII-G700": 47,
+    "GVIII-G700": 46,
     "GVIII-G800": 69
   },
-  "pipeline_snapshot": "2026-12-15",
+  "pipeline_snapshot": "2026-12-16",
   "estimates": {
     "origin": "2026Q2",
     "target": "2026Q3",
@@ -1103,10 +1103,10 @@
         "quarter": "2026Q4",
         "window_start": "2026-10-04",
         "window_end": "2026-12-31",
-        "snapshot": "2026-12-15",
+        "snapshot": "2026-12-16",
         "definition": "E1",
         "events": {
-          "large": 36,
+          "large": 37,
           "mid": 4
         },
         "trailing": {
@@ -1120,15 +1120,15 @@
           }
         },
         "nowcast": {
-          "large": 27.047619047619047,
+          "large": 27.798941798941797,
           "mid": 2.933333333333333,
-          "total": 29.98095238095238
+          "total": 30.73227513227513
         },
         "band": [
-          19.261124794745484,
-          36.782490842490844
+          20.012447546068234,
+          37.53381359381359
         ],
-        "made_utc": "2026-12-15T10:06:24Z"
+        "made_utc": "2026-12-16T21:06:35Z"
       },
       "locked": null,
       "lock": null,
@@ -1732,6 +1732,16 @@
         "nowcast_large": 27.047619047619047,
         "nowcast_mid": 2.933333333333333,
         "nowcast_total": 29.98095238095238
+      },
+      {
+        "date": "2026-12-16",
+        "events_large": 37,
+        "events_mid": 4,
+        "trailing_registry_large": 189,
+        "trailing_registry_mid": 30,
+        "nowcast_large": 27.798941798941797,
+        "nowcast_mid": 2.933333333333333,
+        "nowcast_total": 30.73227513227513
       }
     ]
   }
