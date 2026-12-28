@@ -878,7 +878,7 @@
     "GVIII-G700": 42,
     "GVIII-G800": 69
   },
-  "pipeline_snapshot": "2026-12-27",
+  "pipeline_snapshot": "2026-12-28",
   "estimates": {
     "origin": "2026Q2",
     "target": "2026Q3",
@@ -1103,7 +1103,7 @@
         "quarter": "2026Q4",
         "window_start": "2026-10-04",
         "window_end": "2026-12-31",
-        "snapshot": "2026-12-27",
+        "snapshot": "2026-12-28",
         "definition": "E1",
         "events": {
           "large": 44,
@@ -1128,7 +1128,7 @@
           25.097716273442224,
           42.619082321187584
         ],
-        "made_utc": "2026-12-27T18:06:10Z"
+        "made_utc": "2026-12-28T06:42:30Z"
       },
       "locked": null,
       "lock": null,
@@ -1845,6 +1845,16 @@
       },
       {
         "date": "2026-12-27",
+        "events_large": 44,
+        "events_mid": 4,
+        "trailing_registry_large": 190,
+        "trailing_registry_mid": 30,
+        "nowcast_large": 32.88421052631579,
+        "nowcast_mid": 2.933333333333333,
+        "nowcast_total": 35.81754385964912
+      },
+      {
+        "date": "2026-12-28",
         "events_large": 44,
         "events_mid": 4,
         "trailing_registry_large": 190,
