@@ -871,7 +871,7 @@
     "GULFSTREAM G280": 7,
     "GV-SP (G550)": 4,
     "GVI": 1,
-    "GVI (G650)": 1,
+    "GVI (G650ER)": 1,
     "GVII-G400": 5,
     "GVII-G500": 52,
     "GVII-G600": 44,
@@ -1107,7 +1107,7 @@
         "definition": "E1",
         "events": {
           "large": 44,
-          "mid": 4
+          "mid": 5
         },
         "trailing": {
           "reported": {
@@ -1121,14 +1121,14 @@
         },
         "nowcast": {
           "large": 32.88421052631579,
-          "mid": 2.933333333333333,
-          "total": 35.81754385964912
+          "mid": 3.6666666666666665,
+          "total": 36.550877192982455
         },
         "band": [
-          25.097716273442224,
-          42.619082321187584
+          25.831049606775558,
+          43.35241565452092
         ],
-        "made_utc": "2026-12-29T07:12:35Z"
+        "made_utc": "2026-12-29T19:59:59Z"
       },
       "locked": null,
       "lock": null,
@@ -1866,12 +1866,12 @@
       {
         "date": "2026-12-29",
         "events_large": 44,
-        "events_mid": 4,
+        "events_mid": 5,
         "trailing_registry_large": 190,
         "trailing_registry_mid": 30,
         "nowcast_large": 32.88421052631579,
-        "nowcast_mid": 2.933333333333333,
-        "nowcast_total": 35.81754385964912
+        "nowcast_mid": 3.6666666666666665,
+        "nowcast_total": 36.550877192982455
       }
     ]
   }
