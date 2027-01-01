@@ -312,15 +312,15 @@
     "bytes": 2082
   },
   "submissions/CIK0000040533-submissions-001.json": {
-    "sha256": "4a8a92e3400b8acbac4f80efa8ebb90bbeacc17c274d849a764080beb0f26de5",
-    "bytes": 310653
+    "sha256": "44574be55d7f1011c8ad142c2886d82961a5caf9242c3a7475d27baa28a647d0",
+    "bytes": 311540
   },
   "submissions/CIK0000040533-submissions-002.json": {
-    "sha256": "c94b60668adf2b80181f66e6d52a239d6a61c3e19eaf12e69e36bb64a3b63dff",
-    "bytes": 115564
+    "sha256": "393c3e9d502fd2be867bfafd0c816380a310670dd358276639527a48ab05f51d",
+    "bytes": 117720
   },
   "submissions/CIK0000040533.json": {
-    "sha256": "1e6c6edef72ce52d6d0ea528d1c237aadd86a93f88664304c83a7d92986b5dba",
-    "bytes": 155482
+    "sha256": "46b66c19491e6c55c0c87cdece5a80db1333a969e81449e17b1631510995c5b9",
+    "bytes": 155199
   }
 }
